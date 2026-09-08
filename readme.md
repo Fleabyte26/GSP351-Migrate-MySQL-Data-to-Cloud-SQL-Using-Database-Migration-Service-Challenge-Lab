@@ -5,6 +5,8 @@ If you have attempted **GSP351** repeatedly only to hit endless spinners, grayed
 
 This guide documents the exact workarounds, timing quirks, and tips needed to complete the lab 100% reliably.
 
+I recommend Cloudwallah video as most helpful step by step video
+https://www.youtube.com/watch?v=_8YB5vFDvws&t=435s
 ---
 
 ## 🔑 The Golden Rules of GSP351
